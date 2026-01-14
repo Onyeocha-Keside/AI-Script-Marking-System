@@ -1,0 +1,25 @@
+# AI Script Marking System - OpenAI Only
+# Minimal dependencies for maximum speed
+
+# Core API
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# AI Providers
+openai>=1.12.0
+google-generativeai>=0.5.0
+
+# Image Processing (for compression/speed)
+Pillow>=10.2.0
+
+# Document Parsing
+pypdf2>=3.0.0
+python-docx>=1.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+structlog>=24.1.0
+aiofiles>=23.2.0
